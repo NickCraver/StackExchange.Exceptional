@@ -10,6 +10,6 @@
     <PackageVersion Include="Microsoft.Net.Compilers.Toolset" Version="4.12.0-3.final" />
   </ItemGroup>
   <ItemGroup>
-    <GlobalPackageReference Condition="'$(TargetFramework)'=='net8.0'" Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
+    <GlobalPackageReference Condition="'$(TargetFramework)'=='net10.0'" Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
   </ItemGroup>
 </Project>

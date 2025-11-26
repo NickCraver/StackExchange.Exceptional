@@ -5,7 +5,7 @@ using StackExchange.Exceptional.Internal;
 using StackExchange.Exceptional.Stores;
 using Xunit;
 using Xunit.Abstractions;
-#if NET8_0_OR_GREATER
+#if NET10_0_OR_GREATER
 using Microsoft.Data.SqlClient;
 #else
 using System.Data.SqlClient;
