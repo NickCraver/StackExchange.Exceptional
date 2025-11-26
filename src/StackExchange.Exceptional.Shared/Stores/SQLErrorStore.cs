@@ -4,7 +4,7 @@ using System.Data;
 using System.Threading.Tasks;
 using Dapper;
 using StackExchange.Exceptional.Internal;
-#if NET8_0_OR_GREATER
+#if NET10_0_OR_GREATER
 using Microsoft.Data.SqlClient;
 #else
 using System.Data.SqlClient;
